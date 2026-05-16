@@ -53,7 +53,7 @@ export default function appSrc(express, bodyParser, createReadStream, crypto, ht
   app.get('/req/', handleReq);
   app.post('/req/', handleReq);
 
-  app.all('*', (req, res) => {
+  app.all('/*', (req, res) => {
     res.send('sofia');
   });
 

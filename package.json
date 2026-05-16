@@ -4,5 +4,9 @@
   "type": "module",
   "scripts": {
     "start": "node index.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^4.22.2"
   }
 }
